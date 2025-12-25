@@ -1,0 +1,11 @@
+Platform_ID,Methodology,Efficiency,Scalability,Cost_Effectiveness,Year_Published,Citations
+P001,Directed Evolution,0.85,High,Medium,2023,150
+P002,Rational Design,0.72,Medium,High,2022,89
+P003,De Novo Design,0.65,Low,Low,2024,45
+P004,Chemical Conjugation,0.90,High,High,2021,210
+P005,Enzymatic Ligation,0.88,Medium,Medium,2023,120
+P006,Click Chemistry,0.92,High,Medium,2022,180
+P007,Intein Splicing,0.78,Low,Low,2020,95
+P008,SpyTag/SpyCatcher,0.95,High,High,2023,300
+P009,Sortase A,0.82,Medium,High,2021,110
+P010,Native Chemical Ligation,0.75,Low,Medium,2019,130
